@@ -1249,7 +1249,7 @@
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 773,
+  "fails": 774,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3016,7 +3016,19 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479663-ina-boudier-bakkerlaan-21-4-k195": "2026-11-28T02:39:20",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479662-prinsendam-406": "2026-11-28T02:39:20",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479650-spoorstraat-9-k24": "2026-11-28T02:39:20",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479659-cambridgelaan-789-k5": "2026-11-28T02:39:20"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479659-cambridgelaan-789-k5": "2026-11-28T02:39:20",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479675-van-lieflandlaan-112-k11": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479674-talentenplein-226": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479669-talent-square-165": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479673-burgemeester-fockema%20andreaeplein-101": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479670-burgemeester-fockema%20andreaeplein-378-k1": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479666-pythagoraslaan-113d-k5": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479665-struisenburgdwarsstraat-104": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479677-pythagoraslaan-117e-k3": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479676-plutolaan-329b-213": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479671-ina-boudier-bakkerlaan-65-k516": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479668-winschoterdiep-46-c120": "2026-11-29T00:02:45",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479678-plutolaan-329c-319": "2026-11-29T00:02:45"
   },
   "fails": 0,
   "down_notified": false
@@ -3092,8 +3104,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/1e0e9335/piusplein": "2026-11-28T02:40:17",
    "https://www.pararius.com/studio-for-rent/tilburg/ef826068/poirtersstraat": "2026-11-28T02:40:17"
   },
-  "fails": 2,
-  "down_notified": false
+  "fails": 3,
+  "down_notified": true
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -3731,7 +3743,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 451,
+  "fails": 452,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4252,7 +4264,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-418-corellistraat-5049-et-tilburg-pe4e8a9": "2026-11-27T11:14:47",
    "https://huurportaal.nl/en/listings/house-in-217-enschotsestraat-5014-de-tilburg-paf2d17": "2026-11-28T02:40:59",
    "https://huurportaal.nl/en/listings/studio-begane-grond-p3631a9": "2026-11-28T02:40:59",
-   "https://huurportaal.nl/en/listings/house-in-29-sallandstraat-5018-bt-tilburg-pf5e837": "2026-11-28T10:55:33"
+   "https://huurportaal.nl/en/listings/house-in-29-sallandstraat-5018-bt-tilburg-pf5e837": "2026-11-28T10:55:33",
+   "https://huurportaal.nl/en/listings/te-huur-ruim-2-kamer-appartement-in-het-centrum-p26c47e": "2026-11-29T00:04:34"
   },
   "fails": 0,
   "down_notified": false
