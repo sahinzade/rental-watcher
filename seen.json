@@ -1249,7 +1249,7 @@
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 775,
+  "fails": 776,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3104,7 +3104,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/1e0e9335/piusplein": "2026-11-28T02:40:17",
    "https://www.pararius.com/studio-for-rent/tilburg/ef826068/poirtersstraat": "2026-11-28T02:40:17"
   },
-  "fails": 4,
+  "fails": 5,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3733,7 +3733,11 @@
    "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2421765": "2026-11-28T18:41:42",
    "https://kamernet.nl/en/for-rent/room-den-bosch/tweede-buitenpepers/room-2420575": "2026-11-28T18:41:42",
    "https://kamernet.nl/en/for-rent/room-tilburg/oerlesestraat/room-2338872": "2026-11-28T18:41:42",
-   "https://kamernet.nl/en/for-rent/studio-tilburg/thomas-van-aquinostraat/studio-2421738": "2026-11-28T18:41:42"
+   "https://kamernet.nl/en/for-rent/studio-tilburg/thomas-van-aquinostraat/studio-2421738": "2026-11-28T18:41:42",
+   "https://kamernet.nl/en/for-rent/room-den-bosch/aartshertogenlaan/room-2421927": "2026-11-29T16:22:34",
+   "https://kamernet.nl/en/for-rent/room-breda/wilderen/room-2421857": "2026-11-29T16:22:34",
+   "https://kamernet.nl/en/for-rent/room-breda/magnoliastraat/room-2421843": "2026-11-29T16:22:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/don-sartostraat/room-2421800": "2026-11-29T16:22:34"
   },
   "fails": 0,
   "down_notified": false
@@ -3743,7 +3747,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 453,
+  "fails": 454,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
