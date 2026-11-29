@@ -1249,7 +1249,7 @@
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 774,
+  "fails": 775,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3104,7 +3104,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/1e0e9335/piusplein": "2026-11-28T02:40:17",
    "https://www.pararius.com/studio-for-rent/tilburg/ef826068/poirtersstraat": "2026-11-28T02:40:17"
   },
-  "fails": 3,
+  "fails": 4,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3743,7 +3743,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 452,
+  "fails": 453,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4265,7 +4265,9 @@
    "https://huurportaal.nl/en/listings/house-in-217-enschotsestraat-5014-de-tilburg-paf2d17": "2026-11-28T02:40:59",
    "https://huurportaal.nl/en/listings/studio-begane-grond-p3631a9": "2026-11-28T02:40:59",
    "https://huurportaal.nl/en/listings/house-in-29-sallandstraat-5018-bt-tilburg-pf5e837": "2026-11-28T10:55:33",
-   "https://huurportaal.nl/en/listings/te-huur-ruim-2-kamer-appartement-in-het-centrum-p26c47e": "2026-11-29T00:04:34"
+   "https://huurportaal.nl/en/listings/te-huur-ruim-2-kamer-appartement-in-het-centrum-p26c47e": "2026-11-29T00:04:34",
+   "https://huurportaal.nl/en/listings/apartment-in-46-professor-rogierhof-5014-nt-tilburg-p269824": "2026-11-29T07:15:11",
+   "https://huurportaal.nl/en/listings/apartment-for-rent-in-dr-nolensstraat-5046hp-tilburg-pf19b33": "2026-11-29T07:15:11"
   },
   "fails": 0,
   "down_notified": false
