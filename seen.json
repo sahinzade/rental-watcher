@@ -1161,7 +1161,15 @@
    "17752": "2026-11-24T15:36:22",
    "17748": "2026-11-26T10:35:48",
    "17755": "2026-11-26T10:35:48",
-   "17756": "2026-11-26T10:35:48"
+   "17756": "2026-11-26T10:35:48",
+   "14925": "2026-11-30T14:34:06",
+   "17361": "2026-11-30T14:34:06",
+   "17761": "2026-11-30T14:34:06",
+   "17763": "2026-11-30T14:34:06",
+   "17765": "2026-11-30T14:34:06",
+   "17766": "2026-11-30T14:34:06",
+   "17767": "2026-11-30T14:34:06",
+   "17792": "2026-11-30T14:34:06"
   },
   "fails": 0,
   "down_notified": false
@@ -1244,12 +1252,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 0,
+  "fails": 1,
   "down_notified": false
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 778,
+  "fails": 779,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3111,7 +3119,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/1e0e9335/piusplein": "2026-11-28T02:40:17",
    "https://www.pararius.com/studio-for-rent/tilburg/ef826068/poirtersstraat": "2026-11-28T02:40:17"
   },
-  "fails": 7,
+  "fails": 8,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3744,7 +3752,18 @@
    "https://kamernet.nl/en/for-rent/room-den-bosch/aartshertogenlaan/room-2421927": "2026-11-29T16:22:34",
    "https://kamernet.nl/en/for-rent/room-breda/wilderen/room-2421857": "2026-11-29T16:22:34",
    "https://kamernet.nl/en/for-rent/room-breda/magnoliastraat/room-2421843": "2026-11-29T16:22:34",
-   "https://kamernet.nl/en/for-rent/room-tilburg/don-sartostraat/room-2421800": "2026-11-29T16:22:34"
+   "https://kamernet.nl/en/for-rent/room-tilburg/don-sartostraat/room-2421800": "2026-11-29T16:22:34",
+   "https://kamernet.nl/en/for-rent/room-breda/boschstraat/room-2422144": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-breda/arenberglaan/room-2422106": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-best/speeldonk/room-2422082": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/apartment-tilburg/tobias-asserlaan/apartment-2422072": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/apartment-tilburg/anna-blamanweg/apartment-2421937": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-tilburg/trouwlaan/room-2422060": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-tilburg/trouwlaan/room-2422064": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-tilburg/statenlaan/room-2422053": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/studio-tilburg/bosscheweg/studio-2422040": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-breda/doornboslaan/room-2421433": "2026-11-30T14:37:12",
+   "https://kamernet.nl/en/for-rent/room-best/gebroeders-de-koninglaan/room-2421978": "2026-11-30T14:37:12"
   },
   "fails": 0,
   "down_notified": false
@@ -3754,7 +3773,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 456,
+  "fails": 457,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4282,7 +4301,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-913-europalaan-5042-zp-tilburg-pf2bd20": "2026-11-29T22:47:35",
    "https://huurportaal.nl/en/listings/apartment-in-17-sint-pieterstraat-5014-sb-tilburg-p06aa58": "2026-11-29T22:47:35",
    "https://huurportaal.nl/en/listings/apartment-in-303-puccinistraat-5049-gj-tilburg-p0239c7": "2026-11-30T03:48:10",
-   "https://huurportaal.nl/en/listings/house-in-50-tulpstraat-5014-ac-tilburg-p86e20c": "2026-11-30T03:48:10"
+   "https://huurportaal.nl/en/listings/house-in-50-tulpstraat-5014-ac-tilburg-p86e20c": "2026-11-30T03:48:10",
+   "https://huurportaal.nl/en/listings/appartement-te-huur-p44cb52": "2026-11-30T14:38:04"
   },
   "fails": 0,
   "down_notified": false
