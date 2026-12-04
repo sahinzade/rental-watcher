@@ -437,7 +437,8 @@
    "60140": "2026-12-02T18:33:32",
    "60141": "2026-12-02T18:33:32",
    "60142": "2026-12-02T18:33:32",
-   "60146": "2026-12-04T10:07:45"
+   "60146": "2026-12-04T10:07:45",
+   "60144": "2026-12-04T19:00:21"
   },
   "fails": 0,
   "down_notified": false
@@ -1271,12 +1272,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 6,
+  "fails": 7,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 784,
+  "fails": 785,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3190,7 +3191,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
   },
-  "fails": 1,
+  "fails": 2,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -3864,7 +3865,14 @@
    "https://kamernet.nl/en/for-rent/room-tilburg/besterdring/room-2423075": "2026-12-03T20:00:24",
    "https://kamernet.nl/en/for-rent/room-breda/doenradestraat/room-2422995": "2026-12-03T20:00:24",
    "https://kamernet.nl/en/for-rent/studio-bruchem/inktfordseweg/studio-2422953": "2026-12-03T20:00:24",
-   "https://kamernet.nl/en/for-rent/room-breda/weerijssingel/room-2422620": "2026-12-03T20:00:24"
+   "https://kamernet.nl/en/for-rent/room-breda/weerijssingel/room-2422620": "2026-12-03T20:00:24",
+   "https://kamernet.nl/en/for-rent/room-tilburg/distelbergstraat/room-2423388": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/apartment-breda/ginnekenstraat/apartment-2423334": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/apartment-breda/korte-brugstraat/apartment-2423335": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/studio-teteringen/laanzichtweg/studio-2423295": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/room-eindhoven/dauphinelaan/room-2423172": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/room-tilburg/ardennenlaan/room-2423277": "2026-12-04T19:03:21",
+   "https://kamernet.nl/en/for-rent/studio-hedel/gasthuisstraat/studio-2423259": "2026-12-04T19:03:21"
   },
   "fails": 0,
   "down_notified": false
@@ -3874,7 +3882,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 462,
+  "fails": 463,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4427,7 +4435,8 @@
    "https://huurportaal.nl/en/listings/te-huur-appartement-pastoor-smitsstraat-27-17-in-tilburg-p2def91": "2026-12-04T10:12:06",
    "https://huurportaal.nl/en/listings/1-bedroom-apartment-surface-area-115m2-furnished-p86ffea": "2026-12-04T10:12:06",
    "https://huurportaal.nl/en/listings/westpoint-tilburg-p794c4e": "2026-12-04T10:12:06",
-   "https://huurportaal.nl/en/listings/studio-in-woonwijk-t-zand-tilburg-peb2de9": "2026-12-04T10:12:06"
+   "https://huurportaal.nl/en/listings/studio-in-woonwijk-t-zand-tilburg-peb2de9": "2026-12-04T10:12:06",
+   "https://huurportaal.nl/en/listings/apartment-in-184-puccinistraat-5049-gv-tilburg-p1b6449": "2026-12-04T19:04:08"
   },
   "fails": 0,
   "down_notified": false
