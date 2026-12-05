@@ -1272,12 +1272,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 9,
+  "fails": 10,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 787,
+  "fails": 788,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3201,7 +3201,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
   },
-  "fails": 4,
+  "fails": 5,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3885,7 +3885,9 @@
    "https://kamernet.nl/en/for-rent/studio-hedel/gasthuisstraat/studio-2423259": "2026-12-04T19:03:21",
    "https://kamernet.nl/en/for-rent/room-tilburg/sint-bonifaciusstraat/room-2423417": "2026-12-05T01:44:16",
    "https://kamernet.nl/en/for-rent/room-tilburg/lieve-vrouweplein/room-2423411": "2026-12-05T01:44:16",
-   "https://kamernet.nl/en/for-rent/room-rosmalen/bremhoeven/room-2423445": "2026-12-05T09:53:21"
+   "https://kamernet.nl/en/for-rent/room-rosmalen/bremhoeven/room-2423445": "2026-12-05T09:53:21",
+   "https://kamernet.nl/en/for-rent/room-vlijmen/den-uylplein/room-2423416": "2026-12-05T18:31:25",
+   "https://kamernet.nl/en/for-rent/apartment-breda/liesbosstraat/apartment-2423543": "2026-12-05T18:31:25"
   },
   "fails": 0,
   "down_notified": false
@@ -3895,7 +3897,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 465,
+  "fails": 466,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4454,7 +4456,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-235-rossinistraat-5049-kd-tilburg-pa6657e": "2026-12-05T09:53:58",
    "https://huurportaal.nl/en/listings/apartment-in-35-berlagehof-5041-js-tilburg-p5877d0": "2026-12-05T09:53:58",
    "https://huurportaal.nl/en/listings/korvelseweg-appartement-te-huur-in-tilburg-p5e8cc1": "2026-12-05T09:53:58",
-   "https://huurportaal.nl/en/listings/te-huur-appartement-molenstraat-81-5-in-tilburg-p42f3ac": "2026-12-05T09:53:58"
+   "https://huurportaal.nl/en/listings/te-huur-appartement-molenstraat-81-5-in-tilburg-p42f3ac": "2026-12-05T09:53:58",
+   "https://huurportaal.nl/en/listings/apartment-in-76-berlagehof-5041-jt-tilburg-pff1919": "2026-12-05T18:32:03"
   },
   "fails": 0,
   "down_notified": false
