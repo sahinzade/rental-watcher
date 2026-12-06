@@ -1272,12 +1272,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 13,
+  "fails": 14,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 791,
+  "fails": 792,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3126,7 +3126,19 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479742-ina-boudier-bakkerlaan-109-2-k853": "2026-12-06T00:29:18",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479728-cambridgelaan-231-k4": "2026-12-06T00:29:18",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479743-leuvenplein-214": "2026-12-06T00:29:18",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479726-talent-square-63": "2026-12-06T00:29:18"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479726-talent-square-63": "2026-12-06T00:29:18",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1478933-europaplein-40": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479656-prinsendam-28-k3": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479752-burgemeester-fockema%20andreaeplein-410": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479749-talent-square-429": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479605-weerdsingel-o.z.-66-bis-k31": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479731-salamancapad-265": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479747-gerbrandypad-120": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479750-ina-boudier-bakkerlaan-163-k1542": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479753-ina-boudier-bakkerlaan-107-k1185": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479748-leliestraat-230": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479729-ina-boudier-bakkerlaan-69-2-k658": "2026-12-06T23:07:41",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479740-wouter-van%20doeverenplein-36-k7": "2026-12-06T23:07:41"
   },
   "fails": 0,
   "down_notified": false
@@ -3207,8 +3219,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
   },
-  "fails": 8,
-  "down_notified": true
+  "fails": 0,
+  "down_notified": false
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -3899,7 +3911,8 @@
    "https://kamernet.nl/en/for-rent/apartment-den-bosch/clarastraat/apartment-2423694": "2026-12-06T17:00:19",
    "https://kamernet.nl/en/for-rent/room-tilburg/nicolaas-pieckstraat/room-2414007": "2026-12-06T17:00:19",
    "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2423651": "2026-12-06T17:00:19",
-   "https://kamernet.nl/en/for-rent/room-prinsenbeek/zanddreef/room-2423671": "2026-12-06T17:00:19"
+   "https://kamernet.nl/en/for-rent/room-prinsenbeek/zanddreef/room-2423671": "2026-12-06T17:00:19",
+   "https://kamernet.nl/en/for-rent/room-breda/franklin-rooseveltlaan/room-2423796": "2026-12-06T23:08:38"
   },
   "fails": 0,
   "down_notified": false
@@ -3909,7 +3922,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 469,
+  "fails": 470,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4474,7 +4487,8 @@
    "https://huurportaal.nl/en/listings/house-in-29-jan-van-der-heijdenstraat-5025-ev-tilburg-p59de7c": "2026-12-06T08:03:00",
    "https://huurportaal.nl/en/listings/beautifully-renovated-apartment-on-the-bredaseweg-f29caa": "2026-12-06T08:03:00",
    "https://huurportaal.nl/en/listings/te-huur-huis-capucijnenstraat-in-tilburg-pd4a75e": "2026-12-06T08:03:00",
-   "https://huurportaal.nl/en/listings/apartment-in-292-generaal-smutslaan-5025-ad-tilburg-p24e1fd": "2026-12-06T17:01:02"
+   "https://huurportaal.nl/en/listings/apartment-in-292-generaal-smutslaan-5025-ad-tilburg-p24e1fd": "2026-12-06T17:01:02",
+   "https://huurportaal.nl/en/listings/house-in-64-haydnstraat-5011-nk-tilburg-pfb817a": "2026-12-06T23:09:16"
   },
   "fails": 0,
   "down_notified": false
