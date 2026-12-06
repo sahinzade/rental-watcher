@@ -1272,12 +1272,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 12,
+  "fails": 13,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 790,
+  "fails": 791,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3207,7 +3207,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
   },
-  "fails": 7,
+  "fails": 8,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3894,7 +3894,12 @@
    "https://kamernet.nl/en/for-rent/room-rosmalen/bremhoeven/room-2423445": "2026-12-05T09:53:21",
    "https://kamernet.nl/en/for-rent/room-vlijmen/den-uylplein/room-2423416": "2026-12-05T18:31:25",
    "https://kamernet.nl/en/for-rent/apartment-breda/liesbosstraat/apartment-2423543": "2026-12-05T18:31:25",
-   "https://kamernet.nl/en/for-rent/studio-tilburg/weverstraat/studio-2423613": "2026-12-06T00:30:23"
+   "https://kamernet.nl/en/for-rent/studio-tilburg/weverstraat/studio-2423613": "2026-12-06T00:30:23",
+   "https://kamernet.nl/en/for-rent/room-den-bosch/van-grobbendoncklaan/room-2423731": "2026-12-06T17:00:19",
+   "https://kamernet.nl/en/for-rent/apartment-den-bosch/clarastraat/apartment-2423694": "2026-12-06T17:00:19",
+   "https://kamernet.nl/en/for-rent/room-tilburg/nicolaas-pieckstraat/room-2414007": "2026-12-06T17:00:19",
+   "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2423651": "2026-12-06T17:00:19",
+   "https://kamernet.nl/en/for-rent/room-prinsenbeek/zanddreef/room-2423671": "2026-12-06T17:00:19"
   },
   "fails": 0,
   "down_notified": false
@@ -3904,7 +3909,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 468,
+  "fails": 469,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4468,7 +4473,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-24-kaapkoloniestraat-5025-bw-tilburg-p3bbc08": "2026-12-06T00:30:59",
    "https://huurportaal.nl/en/listings/house-in-29-jan-van-der-heijdenstraat-5025-ev-tilburg-p59de7c": "2026-12-06T08:03:00",
    "https://huurportaal.nl/en/listings/beautifully-renovated-apartment-on-the-bredaseweg-f29caa": "2026-12-06T08:03:00",
-   "https://huurportaal.nl/en/listings/te-huur-huis-capucijnenstraat-in-tilburg-pd4a75e": "2026-12-06T08:03:00"
+   "https://huurportaal.nl/en/listings/te-huur-huis-capucijnenstraat-in-tilburg-pd4a75e": "2026-12-06T08:03:00",
+   "https://huurportaal.nl/en/listings/apartment-in-292-generaal-smutslaan-5025-ad-tilburg-p24e1fd": "2026-12-06T17:01:02"
   },
   "fails": 0,
   "down_notified": false
