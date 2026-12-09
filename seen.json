@@ -1312,12 +1312,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 19,
+  "fails": 20,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 797,
+  "fails": 798,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3200,7 +3200,8 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479337-pythagoraslaan-115-k10": "2026-12-09T01:40:18",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479770-pythagoraslaan-115a-k1": "2026-12-09T01:40:18",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479796-biltstraat-449j": "2026-12-09T01:40:18",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479782-gerbrandypad-158": "2026-12-09T01:40:18"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479782-gerbrandypad-158": "2026-12-09T01:40:18",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1472516-salamancapad-309-k02": "2026-12-09T13:39:24"
   },
   "fails": 0,
   "down_notified": false
@@ -3281,7 +3282,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
   },
-  "fails": 5,
+  "fails": 6,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -3993,7 +3994,13 @@
    "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2424227": "2026-12-08T15:58:34",
    "https://kamernet.nl/en/for-rent/room-den-bosch/onderwijsboulevard/room-2424183": "2026-12-08T15:58:34",
    "https://kamernet.nl/en/for-rent/room-tilburg/armhoefstraat/room-2424151": "2026-12-08T15:58:34",
-   "https://kamernet.nl/en/for-rent/room-den-bosch/oude-engelenseweg/room-2424118": "2026-12-08T15:58:34"
+   "https://kamernet.nl/en/for-rent/room-den-bosch/oude-engelenseweg/room-2424118": "2026-12-08T15:58:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2424561": "2026-12-09T13:40:22",
+   "https://kamernet.nl/en/for-rent/studio-tilburg/boekweitstraat/studio-2424545": "2026-12-09T13:40:22",
+   "https://kamernet.nl/en/for-rent/room-den-bosch/aartshertogenlaan/room-2424522": "2026-12-09T13:40:22",
+   "https://kamernet.nl/en/for-rent/room-den-bosch/aartshertogenlaan/room-2424506": "2026-12-09T13:40:22",
+   "https://kamernet.nl/en/for-rent/room-tilburg/calandhof/room-2424487": "2026-12-09T13:40:22",
+   "https://kamernet.nl/en/for-rent/room-tilburg/paduaplein/room-2423930": "2026-12-09T13:40:22"
   },
   "fails": 0,
   "down_notified": false
@@ -4003,7 +4010,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 475,
+  "fails": 476,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4582,7 +4589,10 @@
    "https://huurportaal.nl/en/listings/appartement-te-huur-in-tilburg-pda5fab": "2026-12-08T15:59:24",
    "https://huurportaal.nl/en/listings/kamer-m-v-dutch-english-pba60cf": "2026-12-08T15:59:24",
    "https://huurportaal.nl/en/listings/leuke-kamer-te-huur-dicht-bij-het-centrum-p6e2695": "2026-12-09T01:42:00",
-   "https://huurportaal.nl/en/listings/studio-studio-surface-area-32m2-available-from-2027-01-01-p7bb04b": "2026-12-09T01:42:00"
+   "https://huurportaal.nl/en/listings/studio-studio-surface-area-32m2-available-from-2027-01-01-p7bb04b": "2026-12-09T01:42:00",
+   "https://huurportaal.nl/en/listings/apartment-in-222-stevenzandsestraat-5021-hj-tilburg-p5ec287": "2026-12-09T13:41:08",
+   "https://huurportaal.nl/en/listings/te-huur-huis-prinsenhoeven-in-tilburg-p8314cd": "2026-12-09T13:41:08",
+   "https://huurportaal.nl/en/listings/apartment-in-57-munttorenstraat-5037-ax-tilburg-p77c849": "2026-12-09T13:41:08"
   },
   "fails": 0,
   "down_notified": false
