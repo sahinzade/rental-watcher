@@ -445,7 +445,12 @@
    "60151": "2026-12-07T15:35:15",
    "60153": "2026-12-08T15:54:58",
    "60154": "2026-12-10T04:33:24",
-   "60158": "2026-12-10T04:33:24"
+   "60158": "2026-12-10T04:33:24",
+   "60159": "2026-12-10T20:08:45",
+   "60156": "2026-12-10T20:08:45",
+   "60163": "2026-12-10T20:08:45",
+   "60161": "2026-12-10T20:08:45",
+   "60164": "2026-12-10T20:08:45"
   },
   "fails": 0,
   "down_notified": false
@@ -1310,19 +1315,22 @@
    "https://magisrealestate.com/for-rent/mister-x/9.34": "2026-11-23T08:39:11",
    "https://magisrealestate.com/for-rent/novum/2%20F828": "2026-11-24T15:36:41",
    "https://magisrealestate.com/for-rent/the-city/The%20City%20Light%20Studio": "2026-11-26T10:35:53",
-   "https://magisrealestate.com/for-rent/novum/346": "2026-12-03T19:57:28"
+   "https://magisrealestate.com/for-rent/novum/346": "2026-12-03T19:57:28",
+   "https://magisrealestate.com/for-rent/aalsterweg/127": "2026-12-10T20:08:54",
+   "https://magisrealestate.com/for-rent/the-general/32D": "2026-12-10T20:08:54",
+   "https://magisrealestate.com/for-rent/boschdijk/38D": "2026-12-10T20:08:54"
   },
   "fails": 0,
   "down_notified": false
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 21,
+  "fails": 22,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 799,
+  "fails": 800,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3215,7 +3223,8 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479773-burgemeester-fockema%20andreaeplein-333-k2": "2026-12-10T04:35:17",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479778-warande-127-k442": "2026-12-10T04:35:17",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479787-europaplein-680": "2026-12-10T04:35:17",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479035-cambridgelaan-811-k1": "2026-12-10T04:35:17"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479035-cambridgelaan-811-k1": "2026-12-10T04:35:17",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1478511-cambridgelaan-263-k2": "2026-12-10T20:10:45"
   },
   "fails": 0,
   "down_notified": false
@@ -3294,10 +3303,15 @@
    "https://www.pararius.com/studio-for-rent/tilburg/b942652a/telegraafstraat": "2026-12-01T23:44:20",
    "https://www.pararius.com/studio-for-rent/tilburg/14a7b862/rentmeesterhof": "2026-12-03T20:00:15",
    "https://www.pararius.com/studio-for-rent/tilburg/d624eac8/korvelseweg": "2026-12-03T20:00:15",
-   "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15"
+   "https://www.pararius.com/studio-for-rent/tilburg/500b6d0e/goirkestraat": "2026-12-03T20:00:15",
+   "https://www.pararius.com/studio-for-rent/tilburg/80a378b6/stationsstraat": "2026-12-10T20:11:26",
+   "https://www.pararius.com/studio-for-rent/tilburg/693ebfba/thomas-van-kempenstraat": "2026-12-10T20:11:26",
+   "https://www.pararius.com/studio-for-rent/tilburg/6fbf57f5/goirkestraat": "2026-12-10T20:11:26",
+   "https://www.pararius.com/studio-for-rent/tilburg/92baca43/rosmolenplein": "2026-12-10T20:11:26",
+   "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26"
   },
-  "fails": 7,
-  "down_notified": true
+  "fails": 0,
+  "down_notified": false
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4018,7 +4032,21 @@
    "https://kamernet.nl/en/for-rent/room-tilburg/stationsstraat/room-2424638": "2026-12-10T04:36:26",
    "https://kamernet.nl/en/for-rent/studio-tilburg/lanciersstraat/studio-2424601": "2026-12-10T04:36:26",
    "https://kamernet.nl/en/for-rent/room-tilburg/broekhovenseweg/room-2424608": "2026-12-10T04:36:26",
-   "https://kamernet.nl/en/for-rent/room-best/gebroeders-de-koninglaan/room-2424569": "2026-12-10T04:36:26"
+   "https://kamernet.nl/en/for-rent/room-best/gebroeders-de-koninglaan/room-2424569": "2026-12-10T04:36:26",
+   "https://kamernet.nl/en/for-rent/room-tilburg/textielplein/room-2424492": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/textielplein/room-2424917": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/goirkestraat/room-2424908": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/apartment-tilburg/zuid-oosterstraat/apartment-2424899": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/wandelboslaan/room-2424888": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/valkenierstraat/room-2424883": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/bisschop-zwijsenstraat/room-2424857": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-breda/generaal-maczekstraat/room-2423622": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-alphen-alphen-chaam/oosterwijksestraat/room-2424842": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-alphen-alphen-chaam/oosterwijksestraat/room-2424838": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-teteringen/laanzichtweg/room-2424834": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/apartment-vught/koestraat/apartment-2424828": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/piusstraat/room-2424807": "2026-12-10T20:11:34",
+   "https://kamernet.nl/en/for-rent/room-tilburg/lieve-vrouweplein/room-2424766": "2026-12-10T20:11:34"
   },
   "fails": 0,
   "down_notified": false
@@ -4028,7 +4056,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 477,
+  "fails": 478,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4611,7 +4639,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-222-stevenzandsestraat-5021-hj-tilburg-p5ec287": "2026-12-09T13:41:08",
    "https://huurportaal.nl/en/listings/te-huur-huis-prinsenhoeven-in-tilburg-p8314cd": "2026-12-09T13:41:08",
    "https://huurportaal.nl/en/listings/apartment-in-57-munttorenstraat-5037-ax-tilburg-p77c849": "2026-12-09T13:41:08",
-   "https://huurportaal.nl/en/listings/house-in-402-ringbaan-noord-5046-ah-tilburg-p5e7aa1": "2026-12-10T04:37:06"
+   "https://huurportaal.nl/en/listings/house-in-402-ringbaan-noord-5046-ah-tilburg-p5e7aa1": "2026-12-10T04:37:06",
+   "https://huurportaal.nl/en/listings/hart-van-brabantlaan-indeling-kamer-pa58a71": "2026-12-10T20:12:33"
   },
   "fails": 0,
   "down_notified": false
