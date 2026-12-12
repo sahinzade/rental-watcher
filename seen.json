@@ -1327,12 +1327,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 24,
+  "fails": 25,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 802,
+  "fails": 803,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3325,8 +3325,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/92baca43/rosmolenplein": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26"
   },
-  "fails": 2,
-  "down_notified": false
+  "fails": 3,
+  "down_notified": true
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4065,7 +4065,8 @@
    "https://kamernet.nl/en/for-rent/room-tilburg/oeverstraat/room-2425153": "2026-12-12T03:29:47",
    "https://kamernet.nl/en/for-rent/apartment-breda/sweelincklaan/apartment-2425149": "2026-12-12T03:29:47",
    "https://kamernet.nl/en/for-rent/apartment-helvoirt/kastanjelaan/apartment-2425071": "2026-12-12T03:29:47",
-   "https://kamernet.nl/en/for-rent/apartment-tilburg/fabriekstraat/apartment-2424831": "2026-12-12T03:29:47"
+   "https://kamernet.nl/en/for-rent/apartment-tilburg/fabriekstraat/apartment-2424831": "2026-12-12T03:29:47",
+   "https://kamernet.nl/en/for-rent/studio-boxtel/molenstraat/studio-2425268": "2026-12-12T18:48:54"
   },
   "fails": 0,
   "down_notified": false
@@ -4075,7 +4076,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 480,
+  "fails": 481,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4663,7 +4664,10 @@
    "https://huurportaal.nl/en/listings/lariksplaats-37-tilburg-p80e964": "2026-12-11T10:14:13",
    "https://huurportaal.nl/en/listings/apartment-in-46-van-hogendorpstraat-5046-ld-tilburg-p9ff4b2": "2026-12-11T10:14:13",
    "https://huurportaal.nl/en/listings/te-huur-huis-sint-josephstraat-in-tilburg-p76eea7": "2026-12-11T10:14:13",
-   "https://huurportaal.nl/en/listings/2-bedrooms-surface-area-70m2-furnished-p261398": "2026-12-12T03:30:27"
+   "https://huurportaal.nl/en/listings/2-bedrooms-surface-area-70m2-furnished-p261398": "2026-12-12T03:30:27",
+   "https://huurportaal.nl/en/listings/house-in-26-betuwestraat-5018-ak-tilburg-pb88f62": "2026-12-12T18:49:32",
+   "https://huurportaal.nl/en/listings/house-in-15-kalmoeshof-5044-aw-tilburg-p431922": "2026-12-12T18:49:32",
+   "https://huurportaal.nl/en/listings/te-huur-appartement-ringbaan-oost-in-tilburg-p7a975b": "2026-12-12T18:49:32"
   },
   "fails": 0,
   "down_notified": false
