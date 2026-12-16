@@ -1266,7 +1266,8 @@
    "17861": "2026-12-16T03:41:14",
    "17864": "2026-12-16T03:41:14",
    "17875": "2026-12-16T03:41:14",
-   "17876": "2026-12-16T03:41:14"
+   "17876": "2026-12-16T03:41:14",
+   "17888": "2026-12-16T14:55:54"
   },
   "fails": 0,
   "down_notified": false
@@ -1347,19 +1348,20 @@
    "https://magisrealestate.com/for-rent/aalsterweg/127": "2026-12-10T20:08:54",
    "https://magisrealestate.com/for-rent/the-general/32D": "2026-12-10T20:08:54",
    "https://magisrealestate.com/for-rent/boschdijk/38D": "2026-12-10T20:08:54",
-   "https://magisrealestate.com/for-rent/de-wester/85A": "2026-12-16T03:41:26"
+   "https://magisrealestate.com/for-rent/de-wester/85A": "2026-12-16T03:41:26",
+   "https://magisrealestate.com/for-rent/mister-x/7.81": "2026-12-16T14:55:56"
   },
   "fails": 0,
   "down_notified": false
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 30,
+  "fails": 31,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 808,
+  "fails": 809,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3300,7 +3302,10 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479757-trouwhof-51": "2026-12-15T08:05:47",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479832-leuvenplein-176": "2026-12-16T03:43:14",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479833-nassaustraat-17-k22": "2026-12-16T03:43:14",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479865-willem-schuylenburglaan-46-k23": "2026-12-16T03:43:14"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479865-willem-schuylenburglaan-46-k23": "2026-12-16T03:43:14",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/external/490-verhoefbelt%20-51d": "2026-12-16T14:57:43",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/external/491-vechtstraat-129a": "2026-12-16T14:57:43",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/external/492-vechtstraat-101b": "2026-12-16T14:57:43"
   },
   "fails": 0,
   "down_notified": false
@@ -3387,7 +3392,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 1,
+  "fails": 2,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4152,7 +4157,15 @@
    "https://kamernet.nl/en/for-rent/apartment-liempde/kasterensestraat/apartment-2425919": "2026-12-16T03:44:15",
    "https://kamernet.nl/en/for-rent/room-tilburg/roelof-kranenburgplein/room-2425877": "2026-12-16T03:44:15",
    "https://kamernet.nl/en/for-rent/room-best/gebroeders-de-koninglaan/room-2425883": "2026-12-16T03:44:15",
-   "https://kamernet.nl/en/for-rent/studio-breda/mauritsstraat/studio-2425871": "2026-12-16T03:44:15"
+   "https://kamernet.nl/en/for-rent/studio-breda/mauritsstraat/studio-2425871": "2026-12-16T03:44:15",
+   "https://kamernet.nl/en/for-rent/room-vught/ockeghemstraat/room-2426165": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/room-tilburg/stratinghpad/room-2426130": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/studio-tilburg/piusstraat/studio-2426128": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/apartment-loon-op-zand/kerkstraat/apartment-2426123": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/apartment-den-bosch/engelsedijk/apartment-2426114": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/studio-eindhoven/chartreslaan/studio-2424791": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/apartment-teteringen/hoolstraat/apartment-2426077": "2026-12-16T14:58:45",
+   "https://kamernet.nl/en/for-rent/room-tilburg/sint-bonifaciusstraat/room-2426072": "2026-12-16T14:58:45"
   },
   "fails": 0,
   "down_notified": false
@@ -4162,7 +4175,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 486,
+  "fails": 487,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4767,7 +4780,10 @@
    "https://huurportaal.nl/en/listings/studio-studio-surface-area-36m2-p9f2621": "2026-12-15T08:07:37",
    "https://huurportaal.nl/en/listings/house-in-1-maarheezepark-5045-kr-tilburg-p23437e": "2026-12-16T03:45:03",
    "https://huurportaal.nl/en/listings/mooie-studentenkamer-nabij-het-centrum-p862031": "2026-12-16T03:45:03",
-   "https://huurportaal.nl/en/listings/studio-studio-surface-area-20m2-pdac840": "2026-12-16T03:45:03"
+   "https://huurportaal.nl/en/listings/studio-studio-surface-area-20m2-pdac840": "2026-12-16T03:45:03",
+   "https://huurportaal.nl/en/listings/te-huur-3-kamers-op-de-ardennenlaan-68-in-tilburg-pe53134": "2026-12-16T14:59:36",
+   "https://huurportaal.nl/en/listings/mooie-kamer-te-huur-in-een-volledig-gerenoveerde-s-pde7892": "2026-12-16T14:59:36",
+   "https://huurportaal.nl/en/listings/nette-studio-op-een-toplocatie-in-het-centrum-van-p393f4b": "2026-12-16T14:59:36"
   },
   "fails": 0,
   "down_notified": false
