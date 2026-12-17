@@ -1357,12 +1357,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 33,
+  "fails": 34,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 811,
+  "fails": 812,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3395,7 +3395,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 4,
+  "fails": 5,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4178,7 +4178,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 489,
+  "fails": 490,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
