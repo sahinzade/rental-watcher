@@ -1391,12 +1391,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 36,
+  "fails": 37,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 814,
+  "fails": 815,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3343,7 +3343,12 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/external/492-vechtstraat-101b": "2026-12-16T14:57:43",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479838-frits-coerslaan-22-k02": "2026-12-17T02:45:57",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479835-van-lieflandlaan-98-k04": "2026-12-17T02:45:57",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1474763-cambridgelaan-761-k1": "2026-12-17T15:39:33"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1474763-cambridgelaan-761-k1": "2026-12-17T15:39:33",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479837-europaplein-236": "2026-12-17T23:24:56",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479840-willem-schuylenburglaan-49-k01": "2026-12-17T23:24:56",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479847-europaplein-28": "2026-12-17T23:24:56",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479849-europaplein-546": "2026-12-17T23:24:56",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479848-winschoterdiep-46-d107": "2026-12-17T23:24:56"
   },
   "fails": 0,
   "down_notified": false
@@ -3430,7 +3435,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 1,
+  "fails": 2,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4222,7 +4227,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 492,
+  "fails": 493,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
