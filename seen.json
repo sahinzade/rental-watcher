@@ -1399,12 +1399,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 41,
+  "fails": 42,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 819,
+  "fails": 820,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3356,7 +3356,16 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479840-willem-schuylenburglaan-49-k01": "2026-12-17T23:24:56",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479847-europaplein-28": "2026-12-17T23:24:56",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479849-europaplein-546": "2026-12-17T23:24:56",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479848-winschoterdiep-46-d107": "2026-12-17T23:24:56"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479848-winschoterdiep-46-d107": "2026-12-17T23:24:56",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479868-talent-square-226": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479866-leuvenplein-149-k1": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479870-stelplaats-520": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479863-salamancapad-383-k24": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1478286-europaplein-31": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479869-keizerstraat-184": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479867-pythagoraslaan-121c-k5": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479864-plutolaan-329c-311": "2026-12-18T23:22:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479871-spoorstraat-9-k19": "2026-12-18T23:22:04"
   },
   "fails": 0,
   "down_notified": false
@@ -3443,7 +3452,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 0,
+  "fails": 1,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4242,7 +4251,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 497,
+  "fails": 498,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4857,7 +4866,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-286-edisonlaan-5021-mj-tilburg-p026c14": "2026-12-17T02:47:31",
    "https://huurportaal.nl/en/listings/leuke-kamer-te-huur-tilburg-p57812f": "2026-12-17T20:00:42",
    "https://huurportaal.nl/en/listings/uw-perfecte-huurwoning-in-tilburg-pf33b0b": "2026-12-18T02:38:50",
-   "https://huurportaal.nl/en/listings/house-in-76-oudenboschstraat-5045-sz-tilburg-p13e56a": "2026-12-18T08:47:42"
+   "https://huurportaal.nl/en/listings/house-in-76-oudenboschstraat-5045-sz-tilburg-p13e56a": "2026-12-18T08:47:42",
+   "https://huurportaal.nl/en/listings/te-huur-ruime-kamer-met-eigen-keuken-in-het-p628677": "2026-12-18T23:23:53"
   },
   "fails": 0,
   "down_notified": false
