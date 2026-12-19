@@ -1399,12 +1399,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 44,
+  "fails": 45,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 822,
+  "fails": 823,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3452,7 +3452,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 3,
+  "fails": 4,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4241,7 +4241,8 @@
    "https://kamernet.nl/en/for-rent/room-eindhoven/fransebaan/room-2426759": "2026-12-18T15:26:59",
    "https://kamernet.nl/en/for-rent/room-breda/mgr-nolensplein/room-2426658": "2026-12-18T15:26:59",
    "https://kamernet.nl/en/for-rent/room-tilburg/veldhovenring/room-2426805": "2026-12-18T19:58:41",
-   "https://kamernet.nl/en/for-rent/room-breda/boschstraat/room-2426801": "2026-12-18T19:58:41"
+   "https://kamernet.nl/en/for-rent/room-breda/boschstraat/room-2426801": "2026-12-18T19:58:41",
+   "https://kamernet.nl/en/for-rent/room-boxtel/corellistraat/room-2426990": "2026-12-19T14:23:43"
   },
   "fails": 0,
   "down_notified": false
@@ -4251,7 +4252,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 500,
+  "fails": 501,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
