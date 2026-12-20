@@ -1399,12 +1399,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 50,
+  "fails": 51,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 828,
+  "fails": 829,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3457,8 +3457,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 2,
-  "down_notified": false
+  "fails": 3,
+  "down_notified": true
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4251,7 +4251,9 @@
    "https://kamernet.nl/en/for-rent/room-breda/doenradestraat/room-2427025": "2026-12-19T18:42:57",
    "https://kamernet.nl/en/for-rent/room-berkel-enschot/craenweide/room-1762902": "2026-12-20T10:32:00",
    "https://kamernet.nl/en/for-rent/studio-breda/nieuwe-boschstraat/studio-2427063": "2026-12-20T10:32:00",
-   "https://kamernet.nl/en/for-rent/studio-tilburg/jan-pieterszoon-coenstraat/studio-2427033": "2026-12-20T10:32:00"
+   "https://kamernet.nl/en/for-rent/studio-tilburg/jan-pieterszoon-coenstraat/studio-2427033": "2026-12-20T10:32:00",
+   "https://kamernet.nl/en/for-rent/studio-breda/karrestraat/studio-2427167": "2026-12-20T15:49:41",
+   "https://kamernet.nl/en/for-rent/room-tilburg/sumatrastraat/room-2427132": "2026-12-20T15:49:41"
   },
   "fails": 0,
   "down_notified": false
@@ -4261,7 +4263,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 506,
+  "fails": 507,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
