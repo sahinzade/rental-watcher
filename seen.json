@@ -1430,12 +1430,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 60,
+  "fails": 61,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 838,
+  "fails": 839,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3427,7 +3427,12 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479908-bisschopssteeg-521": "2026-12-21T23:50:39",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479906-prinsendam-58-k3": "2026-12-21T23:50:39",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479007-pythagoraslaan-107g-k5": "2026-12-21T23:50:39",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1471733-willem-schuylenburglaan-84-k11": "2026-12-21T23:50:39"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1471733-willem-schuylenburglaan-84-k11": "2026-12-21T23:50:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479915-albertine-agnesplein-2--10": "2026-12-22T23:37:53",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479912-burgemeester-oudlaan-342n": "2026-12-22T23:37:53",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479913-struisenburgdwarsstraat-56--2": "2026-12-22T23:37:53",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479914-ina-boudier-bakkerlaan-89-4-k485": "2026-12-22T23:37:53",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479879-biltstraat-99-k34": "2026-12-22T23:37:53"
   },
   "fails": 0,
   "down_notified": false
@@ -3514,7 +3519,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 12,
+  "fails": 13,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4338,7 +4343,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 516,
+  "fails": 517,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
