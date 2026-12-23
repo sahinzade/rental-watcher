@@ -476,7 +476,10 @@
    "60195": "2026-12-22T18:46:09",
    "60197": "2026-12-22T18:46:09",
    "60198": "2026-12-22T18:46:09",
-   "60199": "2026-12-22T18:46:09"
+   "60199": "2026-12-22T18:46:09",
+   "60201": "2026-12-23T17:43:17",
+   "60202": "2026-12-23T17:43:17",
+   "60203": "2026-12-23T17:43:17"
   },
   "fails": 0,
   "down_notified": false
@@ -1435,12 +1438,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 63,
+  "fails": 64,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 841,
+  "fails": 842,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3438,7 +3441,8 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479913-struisenburgdwarsstraat-56--2": "2026-12-22T23:37:53",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479914-ina-boudier-bakkerlaan-89-4-k485": "2026-12-22T23:37:53",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479879-biltstraat-99-k34": "2026-12-22T23:37:53",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479890-lauwerecht-52-k03": "2026-12-23T10:55:43"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479890-lauwerecht-52-k03": "2026-12-23T10:55:43",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479842-bisschopssteeg-451": "2026-12-23T17:45:06"
   },
   "fails": 0,
   "down_notified": false
@@ -3525,7 +3529,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 15,
+  "fails": 16,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4341,7 +4345,10 @@
    "https://kamernet.nl/en/for-rent/studio-breda/korte-brugstraat/studio-2427642": "2026-12-22T18:49:16",
    "https://kamernet.nl/en/for-rent/room-tilburg/oerlesestraat/room-2427602": "2026-12-22T18:49:16",
    "https://kamernet.nl/en/for-rent/room-etten-leur/wielewaal/room-2427704": "2026-12-23T10:56:42",
-   "https://kamernet.nl/en/for-rent/room-tilburg/hoogtedwarsstraat/room-2427020": "2026-12-23T10:56:42"
+   "https://kamernet.nl/en/for-rent/room-tilburg/hoogtedwarsstraat/room-2427020": "2026-12-23T10:56:42",
+   "https://kamernet.nl/en/for-rent/room-tilburg/calandhof/room-2427882": "2026-12-23T17:46:04",
+   "https://kamernet.nl/en/for-rent/room-tilburg/westerpark/room-2427881": "2026-12-23T17:46:04",
+   "https://kamernet.nl/en/for-rent/room-tilburg/westpoint/room-2427872": "2026-12-23T17:46:04"
   },
   "fails": 0,
   "down_notified": false
@@ -4351,7 +4358,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 519,
+  "fails": 520,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
