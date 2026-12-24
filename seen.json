@@ -1438,12 +1438,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 65,
+  "fails": 66,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 843,
+  "fails": 844,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3442,7 +3442,11 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479914-ina-boudier-bakkerlaan-89-4-k485": "2026-12-22T23:37:53",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479879-biltstraat-99-k34": "2026-12-22T23:37:53",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479890-lauwerecht-52-k03": "2026-12-23T10:55:43",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479842-bisschopssteeg-451": "2026-12-23T17:45:06"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479842-bisschopssteeg-451": "2026-12-23T17:45:06",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479917-enny-vredelaan-161-k6": "2026-12-24T02:46:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479918-burgemeester-fockema%20andreaeplein-147": "2026-12-24T02:46:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479916-talent-square-183": "2026-12-24T02:46:04",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479920-talent-square-220": "2026-12-24T02:46:04"
   },
   "fails": 0,
   "down_notified": false
@@ -3529,8 +3533,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 17,
-  "down_notified": true
+  "fails": 0,
+  "down_notified": false
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4358,7 +4362,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 521,
+  "fails": 522,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -4989,7 +4993,9 @@
    "https://huurportaal.nl/en/listings/gezellige-knusse-kamer-met-wastafel-p9f5c78": "2026-12-23T03:41:42",
    "https://huurportaal.nl/en/listings/te-huur-appartement-hasseltstraat-in-tilburg-p7c815e": "2026-12-23T03:41:42",
    "https://huurportaal.nl/en/listings/gelegen-riant-3-kamer-hoekappartement-f3ec58": "2026-12-23T11:00:14",
-   "https://huurportaal.nl/en/listings/perfecte-lokatie-te-huur-per-1-2-2027-pc68dc0": "2026-12-23T11:00:14"
+   "https://huurportaal.nl/en/listings/perfecte-lokatie-te-huur-per-1-2-2027-pc68dc0": "2026-12-23T11:00:14",
+   "https://huurportaal.nl/en/listings/studio-te-huur-in-tilburg-per-1-januari2027-p394e54": "2026-12-24T02:47:28",
+   "https://huurportaal.nl/en/listings/studio-studio-surface-area-21m2-available-from-2026-12-30-pef1a78": "2026-12-24T02:47:28"
   },
   "fails": 0,
   "down_notified": false
