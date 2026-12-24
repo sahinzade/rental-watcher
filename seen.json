@@ -487,7 +487,8 @@
    "60207": "2026-12-24T16:45:11",
    "60212": "2026-12-24T16:45:11",
    "60210": "2026-12-24T16:45:11",
-   "60213": "2026-12-24T16:45:11"
+   "60213": "2026-12-24T16:45:11",
+   "60204": "2026-12-24T21:38:21"
   },
   "fails": 0,
   "down_notified": false
@@ -1447,12 +1448,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 68,
+  "fails": 69,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 846,
+  "fails": 847,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3543,8 +3544,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 2,
-  "down_notified": false
+  "fails": 3,
+  "down_notified": true
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4377,7 +4378,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 524,
+  "fails": 525,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5011,7 +5012,8 @@
    "https://huurportaal.nl/en/listings/perfecte-lokatie-te-huur-per-1-2-2027-pc68dc0": "2026-12-23T11:00:14",
    "https://huurportaal.nl/en/listings/studio-te-huur-in-tilburg-per-1-januari2027-p394e54": "2026-12-24T02:47:28",
    "https://huurportaal.nl/en/listings/studio-studio-surface-area-21m2-available-from-2026-12-30-pef1a78": "2026-12-24T02:47:28",
-   "https://huurportaal.nl/en/listings/house-in-10-vogelplein-5022-bn-tilburg-pdb9054": "2026-12-24T16:48:47"
+   "https://huurportaal.nl/en/listings/house-in-10-vogelplein-5022-bn-tilburg-pdb9054": "2026-12-24T16:48:47",
+   "https://huurportaal.nl/en/listings/apartment-in-68-kruidenlaan-5044-cn-tilburg-p8f4485": "2026-12-24T21:41:43"
   },
   "fails": 0,
   "down_notified": false
