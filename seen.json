@@ -1448,12 +1448,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 69,
+  "fails": 70,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 847,
+  "fails": 848,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3457,7 +3457,13 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479918-burgemeester-fockema%20andreaeplein-147": "2026-12-24T02:46:04",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479916-talent-square-183": "2026-12-24T02:46:04",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479920-talent-square-220": "2026-12-24T02:46:04",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479890-lauwerecht-52-k11": "2026-12-24T09:31:10"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479890-lauwerecht-52-k11": "2026-12-24T09:31:10",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479954-cambridgelaan-301-k3": "2026-12-25T01:49:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479951-stelplaats-98": "2026-12-25T01:49:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479923-parkstraat-7-k24": "2026-12-25T01:49:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479925-rijnlaan-131-k302": "2026-12-25T01:49:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479926-rijnlaan-131-k208": "2026-12-25T01:49:39",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479924-gerbrandypad-86": "2026-12-25T01:49:39"
   },
   "fails": 0,
   "down_notified": false
@@ -3544,8 +3550,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 3,
-  "down_notified": true
+  "fails": 0,
+  "down_notified": false
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4378,7 +4384,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 525,
+  "fails": 526,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
