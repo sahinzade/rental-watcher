@@ -1448,12 +1448,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 80,
+  "fails": 81,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 858,
+  "fails": 859,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3565,7 +3565,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 1,
+  "fails": 2,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4391,7 +4391,9 @@
    "https://kamernet.nl/en/for-rent/apartment-tilburg/zuid-oosterstraat/apartment-2428051": "2026-12-24T16:48:05",
    "https://kamernet.nl/en/for-rent/room-tilburg/christiaan-huygensstraat/room-2428012": "2026-12-24T16:48:05",
    "https://kamernet.nl/en/for-rent/room-best/zwikkerstraat/room-2428198": "2026-12-26T14:01:58",
-   "https://kamernet.nl/en/for-rent/room-breda/grazendonkstraat/room-2428205": "2026-12-26T14:01:58"
+   "https://kamernet.nl/en/for-rent/room-breda/grazendonkstraat/room-2428205": "2026-12-26T14:01:58",
+   "https://kamernet.nl/en/for-rent/apartment-breda/nieuwe-haagdijk/apartment-2428370": "2026-12-27T15:04:41",
+   "https://kamernet.nl/en/for-rent/room-tilburg/armhoefstraat/room-2428275": "2026-12-27T15:04:41"
   },
   "fails": 0,
   "down_notified": false
@@ -4401,7 +4403,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 536,
+  "fails": 537,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5041,7 +5043,8 @@
    "https://huurportaal.nl/en/listings/te-huur-appartement-pieter-vreedeplein-in-tilburg-pe2a9c3": "2026-12-25T15:50:52",
    "https://huurportaal.nl/en/listings/apartment-in-21-kalenbergplaats-5043-rv-tilburg-pd44fa1": "2026-12-25T20:59:37",
    "https://huurportaal.nl/en/listings/apartment-in-184-perosistraat-5049-lp-tilburg-pcdc1b1": "2026-12-26T07:00:23",
-   "https://huurportaal.nl/en/listings/apartment-in-766-hart-van-brabantlaan-5038-jc-tilburg-p0fd148": "2026-12-26T22:32:22"
+   "https://huurportaal.nl/en/listings/apartment-in-766-hart-van-brabantlaan-5038-jc-tilburg-p0fd148": "2026-12-26T22:32:22",
+   "https://huurportaal.nl/en/listings/apartment-in-5-zellerstraat-5011-ep-tilburg-pcabf96": "2026-12-27T15:05:20"
   },
   "fails": 0,
   "down_notified": false
