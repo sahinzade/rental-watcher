@@ -1448,12 +1448,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 78,
+  "fails": 79,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 856,
+  "fails": 857,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3467,7 +3467,18 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479961-winschoterdiep-46-c133": "2026-12-26T00:56:01",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479964-ina-boudier-bakkerlaan-139-k1370": "2026-12-26T00:56:01",
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479962-warande-70-k280": "2026-12-26T00:56:01",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/1479963-opaalweg-242-k5": "2026-12-26T00:56:01"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479963-opaalweg-242-k5": "2026-12-26T00:56:01",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479979-plutolaan-329c-320": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479968-ina-boudier-bakkerlaan-89-2-k453": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479973-struisenburgdwarsstraat-320--2": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479976-burg-reigerstraat-79-k21": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479975-cambridgelaan-811-k2": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479977-salamancapad-227": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479972-talent-square-248": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479978-struisenburgdwarsstraat-294--2": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479974-oudekamp-17-k21": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479023-burg-reigerstraat-79-k41": "2026-12-27T01:50:15",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1478824-wittevrouwensingel-74-k12": "2026-12-27T01:50:15"
   },
   "fails": 0,
   "down_notified": false
@@ -3554,8 +3565,8 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 3,
-  "down_notified": true
+  "fails": 0,
+  "down_notified": false
  },
  "Kamernet (Tilburg)": {
   "seen": {
@@ -4390,7 +4401,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 534,
+  "fails": 535,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
