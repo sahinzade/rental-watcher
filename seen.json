@@ -490,7 +490,8 @@
    "60213": "2026-12-24T16:45:11",
    "60204": "2026-12-24T21:38:21",
    "60214": "2026-12-28T10:48:46",
-   "60215": "2026-12-28T21:16:13"
+   "60215": "2026-12-28T21:16:13",
+   "60216": "2026-12-29T11:44:29"
   },
   "fails": 0,
   "down_notified": false
@@ -1387,7 +1388,8 @@
    "17992": "2026-12-28T10:48:49",
    "17993": "2026-12-28T10:48:49",
    "17994": "2026-12-28T21:16:16",
-   "17995": "2026-12-28T21:16:16"
+   "17995": "2026-12-28T21:16:16",
+   "17998": "2026-12-29T11:44:32"
   },
   "fails": 0,
   "down_notified": false
@@ -1472,19 +1474,23 @@
    "https://magisrealestate.com/for-rent/mister-x/7.81": "2026-12-16T14:55:56",
    "https://magisrealestate.com/for-rent/de-wester/81G": "2026-12-16T22:29:36",
    "https://magisrealestate.com/for-rent/aalsterweg/24-14": "2026-12-24T16:45:23",
-   "https://magisrealestate.com/for-rent/novum/272": "2026-12-28T21:16:20"
+   "https://magisrealestate.com/for-rent/novum/272": "2026-12-28T21:16:20",
+   "https://magisrealestate.com/for-rent/mister-x/9.20": "2026-12-29T11:44:35",
+   "https://magisrealestate.com/for-rent/kloosterdreef/104B": "2026-12-29T11:44:35",
+   "https://magisrealestate.com/for-rent/novum/2%20F711": "2026-12-29T11:44:35",
+   "https://magisrealestate.com/for-rent/the-rumour/14.31": "2026-12-29T11:44:35"
   },
   "fails": 0,
   "down_notified": false
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 87,
+  "fails": 88,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 865,
+  "fails": 866,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3614,7 +3620,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 1,
+  "fails": 2,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4453,7 +4459,11 @@
    "https://kamernet.nl/en/for-rent/apartment-tilburg/tuinstraat/apartment-2428565": "2026-12-28T21:18:49",
    "https://kamernet.nl/en/for-rent/room-tilburg/trouwlaan/room-2428514": "2026-12-28T21:18:49",
    "https://kamernet.nl/en/for-rent/room-best/speeldonk/room-2428530": "2026-12-28T21:18:49",
-   "https://kamernet.nl/en/for-rent/room-tilburg/broekhovenseweg/room-2428468": "2026-12-28T21:18:49"
+   "https://kamernet.nl/en/for-rent/room-tilburg/broekhovenseweg/room-2428468": "2026-12-28T21:18:49",
+   "https://kamernet.nl/en/for-rent/room-vught/wj-van-ghentstraat/room-2428630": "2026-12-29T11:47:24",
+   "https://kamernet.nl/en/for-rent/room-best/gebroeders-de-koninglaan/room-2428631": "2026-12-29T11:47:24",
+   "https://kamernet.nl/en/for-rent/room-vught/wj-van-ghentstraat/room-2428616": "2026-12-29T11:47:24",
+   "https://kamernet.nl/en/for-rent/room-tilburg/louis-regoutstraat/room-2428592": "2026-12-29T11:47:24"
   },
   "fails": 0,
   "down_notified": false
@@ -4463,7 +4473,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 543,
+  "fails": 544,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5113,7 +5123,8 @@
    "https://huurportaal.nl/en/listings/house-in-16-wilniserf-5036-as-tilburg-pdfb676": "2026-12-28T21:19:36",
    "https://huurportaal.nl/en/listings/apartment-in-48-merelstraat-5022-bv-tilburg-p5be651": "2026-12-28T21:19:36",
    "https://huurportaal.nl/en/listings/stijlvolle-en-comfortabele-woning-in-het-centrum-p8d9cfc": "2026-12-28T21:19:36",
-   "https://huurportaal.nl/en/listings/te-huur-appartement-houtstraat-in-tilburg-p1ba27e": "2026-12-29T03:48:14"
+   "https://huurportaal.nl/en/listings/te-huur-appartement-houtstraat-in-tilburg-p1ba27e": "2026-12-29T03:48:14",
+   "https://huurportaal.nl/en/listings/kamer-te-huur-in-gezellig-en-net-studentenhuis-p7f637e": "2026-12-29T11:48:06"
   },
   "fails": 0,
   "down_notified": false
