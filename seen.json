@@ -493,7 +493,10 @@
    "60215": "2026-12-28T21:16:13",
    "60216": "2026-12-29T11:44:29",
    "60218": "2026-12-29T19:13:56",
-   "60219": "2026-12-29T19:13:56"
+   "60219": "2026-12-29T19:13:56",
+   "60220": "2026-12-30T15:25:27",
+   "60221": "2026-12-30T15:25:27",
+   "60224": "2026-12-30T15:25:27"
   },
   "fails": 0,
   "down_notified": false
@@ -1393,7 +1396,14 @@
    "17995": "2026-12-28T21:16:16",
    "17998": "2026-12-29T11:44:32",
    "17961": "2026-12-29T19:14:00",
-   "17962": "2026-12-29T19:14:00"
+   "17962": "2026-12-29T19:14:00",
+   "17914": "2026-12-30T15:25:32",
+   "18013": "2026-12-30T15:25:32",
+   "18014": "2026-12-30T15:25:32",
+   "18015": "2026-12-30T15:25:32",
+   "18018": "2026-12-30T15:25:32",
+   "18020": "2026-12-30T15:25:32",
+   "18021": "2026-12-30T15:25:32"
   },
   "fails": 0,
   "down_notified": false
@@ -1489,12 +1499,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 91,
+  "fails": 92,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 869,
+  "fails": 870,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3630,7 +3640,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 5,
+  "fails": 6,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4475,7 +4485,9 @@
    "https://kamernet.nl/en/for-rent/room-vught/wj-van-ghentstraat/room-2428616": "2026-12-29T11:47:24",
    "https://kamernet.nl/en/for-rent/room-tilburg/louis-regoutstraat/room-2428592": "2026-12-29T11:47:24",
    "https://kamernet.nl/en/for-rent/room-tilburg/oeverstraat/room-2428790": "2026-12-29T19:16:48",
-   "https://kamernet.nl/en/for-rent/room-breda/spuistraat/room-2428667": "2026-12-29T19:16:48"
+   "https://kamernet.nl/en/for-rent/room-breda/spuistraat/room-2428667": "2026-12-29T19:16:48",
+   "https://kamernet.nl/en/for-rent/room-tilburg/groeseindstraat/room-2428919": "2026-12-30T15:28:24",
+   "https://kamernet.nl/en/for-rent/room-breda/leeuwerikstraat/room-2428890": "2026-12-30T15:28:24"
   },
   "fails": 0,
   "down_notified": false
@@ -4485,7 +4497,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 547,
+  "fails": 548,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
