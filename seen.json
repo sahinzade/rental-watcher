@@ -1489,12 +1489,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 89,
+  "fails": 90,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 867,
+  "fails": 868,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3540,7 +3540,10 @@
    "https://www.sshxl.nl/en/rental-offer/long-stay/1479953-leuvenplein-179": "2026-12-29T03:46:30",
    "https://www.sshxl.nl/en/rental-offer/long-stay/external/493-verhoefbelt-41c": "2026-12-29T19:15:46",
    "https://www.sshxl.nl/en/rental-offer/long-stay/external/494-verhoefbelt-27a": "2026-12-29T19:15:46",
-   "https://www.sshxl.nl/en/rental-offer/long-stay/external/495-thomas%20a%20kempisstraat-96b": "2026-12-29T19:15:46"
+   "https://www.sshxl.nl/en/rental-offer/long-stay/external/495-thomas%20a%20kempisstraat-96b": "2026-12-29T19:15:46",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479995-stelplaats-656-k10": "2026-12-30T00:49:10",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479996-talentenplein-139": "2026-12-30T00:49:10",
+   "https://www.sshxl.nl/en/rental-offer/long-stay/1479652-albertine-agnesplein-2--1": "2026-12-30T00:49:10"
   },
   "fails": 0,
   "down_notified": false
@@ -3627,7 +3630,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 3,
+  "fails": 4,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4482,7 +4485,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 545,
+  "fails": 546,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5136,7 +5139,10 @@
    "https://huurportaal.nl/en/listings/kamer-te-huur-in-gezellig-en-net-studentenhuis-p7f637e": "2026-12-29T11:48:06",
    "https://huurportaal.nl/en/listings/apartment-in-93-goirkestraat-5046-ge-tilburg-pc8f8c0": "2026-12-29T19:17:26",
    "https://huurportaal.nl/en/listings/house-in-20-mascagnistraat-5049-bm-tilburg-p70b7c3": "2026-12-29T19:17:26",
-   "https://huurportaal.nl/en/listings/apartment-in-12-abdij-van-rijnsburgplein-5037-cj-tilburg-pd4ed22": "2026-12-29T19:17:26"
+   "https://huurportaal.nl/en/listings/apartment-in-12-abdij-van-rijnsburgplein-5037-cj-tilburg-pd4ed22": "2026-12-29T19:17:26",
+   "https://huurportaal.nl/en/listings/te-huur-appartement-enschotsestraat-in-tilburg-p0a1b1d": "2026-12-30T00:50:47",
+   "https://huurportaal.nl/en/listings/house-in-5-bakkumsingel-5043-xt-tilburg-pbc10c7": "2026-12-30T00:50:47",
+   "https://huurportaal.nl/en/listings/kamer-1-pb956cb": "2026-12-30T00:50:47"
   },
   "fails": 0,
   "down_notified": false
