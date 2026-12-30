@@ -1492,19 +1492,20 @@
    "https://magisrealestate.com/for-rent/mister-x/9.20": "2026-12-29T11:44:35",
    "https://magisrealestate.com/for-rent/kloosterdreef/104B": "2026-12-29T11:44:35",
    "https://magisrealestate.com/for-rent/novum/2%20F711": "2026-12-29T11:44:35",
-   "https://magisrealestate.com/for-rent/the-rumour/14.31": "2026-12-29T11:44:35"
+   "https://magisrealestate.com/for-rent/the-rumour/14.31": "2026-12-29T11:44:35",
+   "https://magisrealestate.com/for-rent/novum/352": "2026-12-30T21:33:26"
   },
   "fails": 0,
   "down_notified": false
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 92,
+  "fails": 93,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 870,
+  "fails": 871,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3640,7 +3641,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 6,
+  "fails": 7,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4497,7 +4498,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 548,
+  "fails": 549,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5155,7 +5156,10 @@
    "https://huurportaal.nl/en/listings/te-huur-appartement-enschotsestraat-in-tilburg-p0a1b1d": "2026-12-30T00:50:47",
    "https://huurportaal.nl/en/listings/house-in-5-bakkumsingel-5043-xt-tilburg-pbc10c7": "2026-12-30T00:50:47",
    "https://huurportaal.nl/en/listings/kamer-1-pb956cb": "2026-12-30T00:50:47",
-   "https://huurportaal.nl/en/listings/apartment-in-27-lavendelweg-5044-aa-tilburg-pac7dfd": "2026-12-30T07:27:04"
+   "https://huurportaal.nl/en/listings/apartment-in-27-lavendelweg-5044-aa-tilburg-pac7dfd": "2026-12-30T07:27:04",
+   "https://huurportaal.nl/en/listings/apartment-in-286-edisonlaan-5021-mj-tilburg-pf053d8": "2026-12-30T21:36:43",
+   "https://huurportaal.nl/en/listings/te-huur-ruime-kamer-met-eigen-keuken-in-het-p31d6fb": "2026-12-30T21:36:43",
+   "https://huurportaal.nl/en/listings/apartment-in-90-koopvaardijstraat-5017-bh-tilburg-pc150ff": "2026-12-30T21:36:43"
   },
   "fails": 0,
   "down_notified": false
