@@ -496,7 +496,8 @@
    "60219": "2026-12-29T19:13:56",
    "60220": "2026-12-30T15:25:27",
    "60221": "2026-12-30T15:25:27",
-   "60224": "2026-12-30T15:25:27"
+   "60224": "2026-12-30T15:25:27",
+   "60227": "2026-12-31T08:56:01"
   },
   "fails": 0,
   "down_notified": false
@@ -1500,12 +1501,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 94,
+  "fails": 95,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 872,
+  "fails": 873,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3642,7 +3643,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 8,
+  "fails": 9,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4499,7 +4500,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 550,
+  "fails": 551,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5160,7 +5161,8 @@
    "https://huurportaal.nl/en/listings/apartment-in-27-lavendelweg-5044-aa-tilburg-pac7dfd": "2026-12-30T07:27:04",
    "https://huurportaal.nl/en/listings/apartment-in-286-edisonlaan-5021-mj-tilburg-pf053d8": "2026-12-30T21:36:43",
    "https://huurportaal.nl/en/listings/te-huur-ruime-kamer-met-eigen-keuken-in-het-p31d6fb": "2026-12-30T21:36:43",
-   "https://huurportaal.nl/en/listings/apartment-in-90-koopvaardijstraat-5017-bh-tilburg-pc150ff": "2026-12-30T21:36:43"
+   "https://huurportaal.nl/en/listings/apartment-in-90-koopvaardijstraat-5017-bh-tilburg-pc150ff": "2026-12-30T21:36:43",
+   "https://huurportaal.nl/en/listings/apartment-in-134-verdiplein-5049-nr-tilburg-pe8d30d": "2026-12-31T08:59:27"
   },
   "fails": 0,
   "down_notified": false
