@@ -1502,12 +1502,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 98,
+  "fails": 99,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 876,
+  "fails": 877,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3648,7 +3648,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/8456f965/hasseltstraat": "2026-12-10T20:11:26",
    "https://www.pararius.com/studio-for-rent/tilburg/44827c35/daniel-josephus-jittastraat": "2026-12-15T08:06:44"
   },
-  "fails": 12,
+  "fails": 13,
   "down_notified": true
  },
  "Kamernet (Tilburg)": {
@@ -4501,7 +4501,8 @@
    "https://kamernet.nl/en/for-rent/room-den-bosch/commissaris-de-quaylaan/room-2412430": "2026-12-31T17:01:06",
    "https://kamernet.nl/en/for-rent/apartment-tilburg/zuid-oosterstraat/apartment-2429171": "2026-12-31T17:01:06",
    "https://kamernet.nl/en/for-rent/room-den-bosch/pettelaarseweg/room-2429126": "2026-12-31T17:01:06",
-   "https://kamernet.nl/en/for-rent/room-tilburg/lage-witsiebaan/room-2324210": "2026-12-31T17:01:06"
+   "https://kamernet.nl/en/for-rent/room-tilburg/lage-witsiebaan/room-2324210": "2026-12-31T17:01:06",
+   "https://kamernet.nl/en/for-rent/studio-den-bosch/boschveldweg/studio-2429194": "2027-01-01T11:20:41"
   },
   "fails": 0,
   "down_notified": false
@@ -4511,7 +4512,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 554,
+  "fails": 555,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
@@ -5174,7 +5175,9 @@
    "https://huurportaal.nl/en/listings/te-huur-ruime-kamer-met-eigen-keuken-in-het-p31d6fb": "2026-12-30T21:36:43",
    "https://huurportaal.nl/en/listings/apartment-in-90-koopvaardijstraat-5017-bh-tilburg-pc150ff": "2026-12-30T21:36:43",
    "https://huurportaal.nl/en/listings/apartment-in-134-verdiplein-5049-nr-tilburg-pe8d30d": "2026-12-31T08:59:27",
-   "https://huurportaal.nl/en/listings/te-huur-appartement-weverskaarde-in-tilburg-p29e8c9": "2026-12-31T17:01:54"
+   "https://huurportaal.nl/en/listings/te-huur-appartement-weverskaarde-in-tilburg-p29e8c9": "2026-12-31T17:01:54",
+   "https://huurportaal.nl/en/listings/te-huur-kamer-in-statig-pand-midden-in-het-p3ddd6b": "2027-01-01T11:21:22",
+   "https://huurportaal.nl/en/listings/apartment-in-42-hasseltplein-5042-ac-tilburg-pcd8f2d": "2027-01-01T11:21:22"
   },
   "fails": 0,
   "down_notified": false
