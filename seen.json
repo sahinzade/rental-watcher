@@ -1502,12 +1502,12 @@
  },
  "Holland2Stay (Tilburg)": {
   "seen": {},
-  "fails": 103,
+  "fails": 104,
   "down_notified": true
  },
  "Holland2Stay (tumu)": {
   "seen": {},
-  "fails": 881,
+  "fails": 882,
   "down_notified": true
  },
  "SSH Short Stay": {
@@ -3656,7 +3656,7 @@
    "https://www.pararius.com/studio-for-rent/tilburg/9a4789ab/hasseltstraat": "2027-01-02T14:17:53",
    "https://www.pararius.com/studio-for-rent/tilburg/42067233/stationsstraat": "2027-01-02T14:17:53"
   },
-  "fails": 0,
+  "fails": 1,
   "down_notified": false
  },
  "Kamernet (Tilburg)": {
@@ -4515,7 +4515,9 @@
    "https://kamernet.nl/en/for-rent/apartment-den-bosch/engelsedijk/apartment-2429385": "2027-01-02T14:17:56",
    "https://kamernet.nl/en/for-rent/room-den-bosch/fahrenheitstraat/room-2429063": "2027-01-02T14:17:56",
    "https://kamernet.nl/en/for-rent/room-tilburg/alleenhouderstraat/room-2429366": "2027-01-02T14:17:56",
-   "https://kamernet.nl/en/for-rent/room-tilburg/alleenhouderstraat/room-2429362": "2027-01-02T14:17:56"
+   "https://kamernet.nl/en/for-rent/room-tilburg/alleenhouderstraat/room-2429362": "2027-01-02T14:17:56",
+   "https://kamernet.nl/en/for-rent/room-tilburg/distelbergstraat/room-2429485": "2027-01-02T19:32:42",
+   "https://kamernet.nl/en/for-rent/apartment-breda/nieuwe-haagdijk/apartment-2429456": "2027-01-02T19:32:42"
   },
   "fails": 0,
   "down_notified": false
@@ -4525,7 +4527,7 @@
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-hoefstraat-129-c/80836331": "2026-07-30T18:04:34",
    "https://www.funda.nl/en/detail/huur/tilburg/appartement-rosmolenplein-4-d/80836333": "2026-07-30T18:04:34"
   },
-  "fails": 559,
+  "fails": 560,
   "down_notified": true
  },
  "Huurportaal (Tilburg)": {
